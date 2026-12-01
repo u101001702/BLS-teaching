@@ -777,3 +777,5 @@ function stop(){if(timer)clearInterval(timer);timer=null;icon.innerHTML='<path d
 dot.onclick=()=>{try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume&&ctx.resume()}catch(e){ctx=null}timer?stop():start();};
 document.querySelectorAll("#metro [data-bpm]").forEach(b=>b.onclick=()=>{bpm=+b.dataset.bpm;document.querySelectorAll("#metro [data-bpm]").forEach(x=>x.setAttribute("aria-pressed",x===b));if(timer)start();});
 </script>
+
+<script data-goatcounter="https://tzwayne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
